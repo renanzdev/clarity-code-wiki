@@ -91,7 +91,7 @@ export default function Footer() {
                 fontFamily: "var(--text-font-family)",
               }}
             >
-              Um projeto da RZ Tecnologia.
+              Um projeto de RenanDev.
             </span>
           </div>
         </div>
@@ -118,7 +118,7 @@ export default function Footer() {
             fontFamily: "var(--text-font-family)",
           }}
         >
-          &copy; {new Date().getFullYear()} RZ Tecnologia. Todos os direitos
+          &copy; {new Date().getFullYear()} RenanDev. Todos os direitos
           reservados.
         </span>
 
